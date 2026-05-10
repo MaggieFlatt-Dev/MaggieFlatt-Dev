@@ -4,6 +4,11 @@ I'm Maggie, a web development student at Nashville Software School
 
 #### 🔭 What I’m currently working on:
 
+[WanderLens]- NSS fullstack capstone
+Repos:
+(https://github.com/MaggieFlatt-Dev/WanderLens-client)
+(https://github.com/MaggieFlatt-Dev/WanderLens-api) 
+
 [Quest Hall](https://github.com/MaggieFlatt-Dev/quest-hall) - NSS client-side capstone
 
 #### 💻 Tech Stack:
