@@ -1,6 +1,6 @@
 ## Hello there 👋
 
-I'm Maggie, a web development student at Nashville Software School
+I'm Maggie, a software developer for Twin Suns LLC
 
 #### 🔭 What I’m currently working on:
 
